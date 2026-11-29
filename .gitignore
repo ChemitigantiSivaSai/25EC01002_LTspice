@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# LTspice generated files
+*.raw
+*.log
+*.net
+*.op.raw
+*.plt
+*.bak
+*.backup
+.ipynb_checkpoints/
